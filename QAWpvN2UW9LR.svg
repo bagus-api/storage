@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" width="100%" height="100%">
+  <defs>
+    <!-- Gradien Warna -->
+    <linearGradient id="bgWave1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f9f5f0"/>
+      <stop offset="100%" stop-color="#eaf6f8"/>
+    </linearGradient>
+    <linearGradient id="gearGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d8dbf4"/>
+      <stop offset="100%" stop-color="#b7bce8"/>
+    </linearGradient>
+    <linearGradient id="yellowPuzzle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe033"/>
+      <stop offset="100%" stop-color="#f7a800"/>
+    </linearGradient>
+    <linearGradient id="purplePuzzle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9e87f7"/>
+      <stop offset="100%" stop-color="#6449e0"/>
+    </linearGradient>
+    <linearGradient id="pinkPuzzle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f75d7d"/>
+      <stop offset="100%" stop-color="#d93b5b"/>
+    </linearGradient>
+    <linearGradient id="greenPuzzle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7cd492"/>
+      <stop offset="100%" stop-color="#4aa869"/>
+    </linearGradient>
+    <linearGradient id="platformRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7b6cf6"/>
+      <stop offset="50%" stop-color="#9b8cfa"/>
+      <stop offset="100%" stop-color="#7b6cf6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background Wave -->
+  <path d="M40,480 C30,360 90,260 150,200 C210,140 280,140 340,180 C400,220 450,140 530,130 C610,120 690,220 730,320 C760,395 760,440 755,480 Z" fill="url(#bgWave1)"/>
+
+  <!-- Decorative Circles/Dots -->
+  <circle cx="350" cy="170" r="14" fill="none" stroke="#f0ebe4" stroke-width="5"/>
+  <circle cx="460" cy="160" r="5" fill="#ffffff"/>
+  <circle cx="600" cy="190" r="6" fill="#d9eef2"/>
+  <circle cx="110" cy="300" r="7" fill="#ffffff"/>
+  <circle cx="95" cy="360" r="5" fill="#d9eef2"/>
+
+  <!-- Gears Background -->
+  <!-- Big Right Gear -->
+  <g transform="translate(610, 355)" fill="url(#gearGrad)" opacity="0.85">
+    <circle r="75"/>
+    <circle r="35" fill="#eaf6f8"/>
+    <g id="gearTeethBig">
+      <rect x="-14" y="-95" width="28" height="26" rx="4"/>
+      <rect x="-14" y="69" width="28" height="26" rx="4"/>
+      <rect x="-95" y="-14" width="26" height="28" rx="4"/>
+      <rect x="69" y="-14" width="26" height="28" rx="4"/>
+      <rect x="-14" y="-95" width="28" height="26" rx="4" transform="rotate(45)"/>
+      <rect x="-14" y="69" width="28" height="26" rx="4" transform="rotate(45)"/>
+      <rect x="-95" y="-14" width="26" height="28" rx="4" transform="rotate(45)"/>
+      <rect x="69" y="-14" width="26" height="28" rx="4" transform="rotate(45)"/>
+    </g>
+  </g>
+
+  <!-- Medium Top Right Gear -->
+  <g transform="translate(675, 225) scale(0.6)" fill="url(#gearGrad)" opacity="0.8">
+    <circle r="70"/>
+    <circle r="30" fill="#f2f6fa"/>
+    <rect x="-14" y="-90" width="28" height="26" rx="4"/>
+    <rect x="-14" y="64" width="28" height="26" rx="4"/>
+    <rect x="-90" y="-14" width="26" height="28" rx="4"/>
+    <rect x="64" y="-14" width="26" height="28" rx="4"/>
+    <rect x="-14" y="-90" width="28" height="26" rx="4" transform="rotate(45)"/>
+    <rect x="-14" y="64" width="28" height="26" rx="4" transform="rotate(45)"/>
+    <rect x="-90" y="-14" width="26" height="28" rx="4" transform="rotate(45)"/>
+    <rect x="64" y="-14" width="26" height="28" rx="4" transform="rotate(45)"/>
+    <circle r="44" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.5"/>
+  </g>
+
+  <!-- Small Top Left Gear -->
+  <g transform="translate(230, 175) scale(0.35)" fill="url(#gearGrad)" opacity="0.85">
+    <circle r="68"/>
+    <circle r="32" fill="#f5f3f0"/>
+    <rect x="-14" y="-88" width="28" height="24" rx="4"/>
+    <rect x="-14" y="64" width="28" height="24" rx="4"/>
+    <rect x="-88" y="-14" width="24" height="28" rx="4"/>
+    <rect x="64" y="-14" width="24" height="28" rx="4"/>
+    <rect x="-14" y="-88" width="28" height="24" rx="4" transform="rotate(45)"/>
+    <rect x="-14" y="64" width="28" height="24" rx="4" transform="rotate(45)"/>
+    <rect x="-88" y="-14" width="24" height="28" rx="4" transform="rotate(45)"/>
+    <rect x="64" y="-14" width="24" height="28" rx="4" transform="rotate(45)"/>
+  </g>
+
+  <!-- Medium Left Gear -->
+  <g transform="translate(150, 380) scale(0.8)" fill="url(#gearGrad)" opacity="0.8">
+    <circle r="75"/>
+    <circle r="35" fill="#eaf6f8"/>
+    <rect x="-14" y="-95" width="28" height="26" rx="4"/>
+    <rect x="-14" y="69" width="28" height="26" rx="4"/>
+    <rect x="-95" y="-14" width="26" height="28" rx="4"/>
+    <rect x="69" y="-14" width="26" height="28" rx="4"/>
+    <rect x="-14" y="-95" width="28" height="26" rx="4" transform="rotate(45)"/>
+    <rect x="-14" y="69" width="28" height="26" rx="4" transform="rotate(45)"/>
+    <rect x="-95" y="-14" width="26" height="28" rx="4" transform="rotate(45)"/>
+    <rect x="69" y="-14" width="26" height="28" rx="4" transform="rotate(45)"/>
+  </g>
+
+  <!-- Grass / Bushes -->
+  <g fill="#c9e07e">
+    <circle cx="80" cy="465" r="18"/>
+    <circle cx="110" cy="455" r="24"/>
+    <circle cx="145" cy="460" r="22"/>
+    <circle cx="175" cy="465" r="20"/>
+    <circle cx="620" cy="460" r="24"/>
+    <circle cx="660" cy="458" r="22"/>
+    <circle cx="700" cy="464" r="18"/>
+    <circle cx="730" cy="468" r="14"/>
+  </g>
+  <g fill="#9ecb64">
+    <path d="M55,480 Q95,450 135,480 Z"/>
+    <path d="M120,480 Q155,445 190,480 Z"/>
+    <path d="M600,480 Q645,445 690,480 Z"/>
+    <path d="M675,480 Q715,450 745,480 Z"/>
+  </g>
+
+  <!-- Platform Base -->
+  <ellipse cx="400" cy="488" rx="360" ry="18" fill="url(#platformRim)"/>
+  <ellipse cx="400" cy="482" rx="355" ry="15" fill="#e5e7fa"/>
+  <!-- Shadows on platform -->
+  <ellipse cx="230" cy="485" rx="18" ry="4" fill="#9c9ed6" opacity="0.5"/>
+  <ellipse cx="320" cy="485" rx="28" ry="5" fill="#7c7eb8" opacity="0.5"/>
+  <ellipse cx="445" cy="485" rx="14" ry="4" fill="#9c9ed6" opacity="0.5"/>
+  <ellipse cx="595" cy="485" rx="18" ry="4" fill="#9c9ed6" opacity="0.5"/>
+
+  <!-- Left Stepladder -->
+  <g stroke="#292c61" stroke-width="5" stroke-linecap="round">
+    <line x1="120" y1="388" x2="96" y2="482"/>
+    <line x1="158" y1="388" x2="184" y2="482"/>
+    <line x1="112" y1="420" x2="168" y2="420" stroke-width="4"/>
+    <line x1="104" y1="450" x2="176" y2="450" stroke-width="4"/>
+  </g>
+  <rect x="115" y="382" width="60" height="8" rx="3" fill="#f7b754"/>
+
+  <!-- Right Stepladder -->
+  <g stroke="#292c61" stroke-width="5" stroke-linecap="round">
+    <line x1="510" y1="395" x2="495" y2="482"/>
+    <line x1="555" y1="395" x2="578" y2="482"/>
+    <line x1="505" y1="425" x2="562" y2="425" stroke-width="4"/>
+    <line x1="498" y1="455" x2="570" y2="455" stroke-width="4"/>
+  </g>
+
+  <!-- Puzzle Piece 1: Pink (Bottom Left) -->
+  <path d="M180,355 L235,355 C235,335 220,315 245,310 C270,305 275,330 265,355 L325,355 L325,395 C305,395 290,410 295,430 C300,450 315,440 325,440 L325,482 L180,482 Z" fill="url(#pinkPuzzle)"/>
+  <rect x="195" y="370" width="22" height="55" rx="3" fill="#ff7896" opacity="0.45"/>
+  <rect x="235" y="425" width="35" height="35" rx="3" fill="#ff7896" opacity="0.35"/>
+
+  <!-- Puzzle Piece 2: Green (Bottom Right) -->
+  <path d="M360,355 L415,355 C415,375 400,395 425,400 C450,405 455,380 445,355 L505,355 L505,482 L360,482 L360,440 C340,440 315,445 310,420 C305,395 335,395 360,400 Z" fill="url(#greenPuzzle)"/>
+  <rect x="465" y="375" width="25" height="60" rx="3" fill="#a2ebb4" opacity="0.45"/>
+  <rect x="380" y="420" width="40" height="25" rx="3" fill="#a2ebb4" opacity="0.35"/>
+
+  <!-- Puzzle Piece 3: Yellow (Top Left) -->
+  <g transform="rotate(-7, 240, 260)">
+    <path d="M165,195 L310,195 L310,235 C330,235 355,230 360,255 C365,280 335,280 310,275 L310,320 L260,320 C260,295 245,280 225,285 C205,290 215,305 215,320 L165,320 Z" fill="url(#yellowPuzzle)"/>
+    <rect x="180" y="210" width="100" height="18" rx="3" fill="#fff199" opacity="0.5"/>
+  </g>
+
+  <!-- Puzzle Piece 4: Purple (Top Right) -->
+  <g transform="rotate(6, 440, 260)">
+    <path d="M375,190 L520,190 L520,315 L465,315 C465,335 470,360 445,360 C420,360 420,335 425,315 L375,315 L375,270 C395,270 410,255 405,235 C400,215 385,225 375,225 Z" fill="url(#purplePuzzle)"/>
+    <rect x="445" y="210" width="55" height="45" rx="3" fill="#baa9ff" opacity="0.4"/>
+    <rect x="440" y="275" width="25" height="25" rx="3" fill="#baa9ff" opacity="0.3"/>
+  </g>
+
+  <!-- Character 1: Man on Left Ladder -->
+  <g>
+    <!-- Legs -->
+    <path d="M148,295 L138,382 L152,382 L162,295 Z" fill="#232454"/>
+    <path d="M162,295 L170,350 L182,350 L175,295 Z" fill="#18193d"/>
+    <!-- Shoes -->
+    <path d="M133,382 L155,382 L150,374 L138,376 Z" fill="#14142b"/>
+    <!-- Body/Shirt -->
+    <path d="M142,225 C140,210 155,205 168,210 L178,295 L142,295 Z" fill="#467ef5"/>
+    <!-- Arm holding yellow puzzle -->
+    <path d="M145,220 C130,245 140,268 175,260 L198,255 L200,244 L175,248 C155,250 152,235 160,220 Z" fill="#467ef5"/>
+    <!-- Hand -->
+    <circle cx="204" cy="249" r="7" fill="#fcd1b6"/>
+    <!-- Head -->
+    <circle cx="163" cy="190" r="15" fill="#fcd1b6"/>
+    <!-- Hair & Beard -->
+    <path d="M147,188 C145,172 165,165 176,178 C179,181 178,187 175,187 C171,180 156,182 147,188 Z" fill="#1f1e38"/>
+    <path d="M150,192 C152,205 168,208 177,196 L174,193 C167,201 157,199 154,192 Z" fill="#1f1e38"/>
+    <!-- Glasses -->
+    <rect x="157" y="185" width="9" height="6" rx="2" fill="none" stroke="#1f1e38" stroke-width="1.8"/>
+    <rect x="168" y="185" width="8" height="6" rx="2" fill="none" stroke="#1f1e38" stroke-width="1.8"/>
+  </g>
+
+  <!-- Character 2: Woman in Center -->
+  <g>
+    <!-- Legs -->
+    <path d="M292,365 L288,482 L302,482 L310,365 Z" fill="#2d2e5c"/>
+    <path d="M312,365 L335,482 L348,482 L332,365 Z" fill="#3a3b73"/>
+    <!-- Shoes -->
+    <path d="M286,482 L310,482 L306,488 L286,488 Z" fill="#1c1d3d"/>
+    <path d="M333,482 L355,482 L352,488 L333,488 Z" fill="#1c1d3d"/>
+    <!-- Body/Shirt -->
+    <path d="M288,300 C290,285 325,285 330,300 L335,368 L290,368 Z" fill="#705df2"/>
+    <!-- Arm holding clipboard -->
+    <path d="M290,305 L278,350 L315,342 L312,330 L292,334 L300,308 Z" fill="#705df2"/>
+    <!-- Clipboard -->
+    <g transform="rotate(8, 332, 335)">
+      <rect x="315" y="305" width="38" height="50" rx="3" fill="#ffb82e"/>
+      <rect x="326" y="301" width="16" height="7" rx="2" fill="#d93b5b"/>
+    </g>
+    <!-- Hand -->
+    <circle cx="316" cy="336" r="6" fill="#fcd1b6"/>
+    <!-- Head & Hair -->
+    <circle cx="316" cy="276" r="14" fill="#fcd1b6"/>
+    <path d="M300,278 C298,260 322,250 332,265 C335,270 328,274 322,272 C315,270 308,280 306,292 C298,292 294,284 300,278 Z" fill="#1e1c3a"/>
+  </g>
+
+  <!-- Character 3: Man on Right Ladder -->
+  <g>
+    <!-- Legs -->
+    <path d="M510,295 L505,390 L520,390 L526,295 Z" fill="#232454"/>
+    <path d="M525,295 L540,390 L555,390 L542,295 Z" fill="#18193d"/>
+    <!-- Body/Red Shirt -->
+    <path d="M505,225 C508,210 538,210 542,225 L544,295 L508,295 Z" fill="#de4360"/>
+    <!-- Arm holding purple puzzle -->
+    <path d="M532,228 L522,262 L480,258 L480,245 L515,248 L522,225 Z" fill="#de4360"/>
+    <!-- Hand -->
+    <circle cx="476" cy="252" r="6.5" fill="#fcd1b6"/>
+    <!-- Head & Hair -->
+    <circle cx="518" cy="195" r="14" fill="#fcd1b6"/>
+    <path d="M502,190 C505,172 528,170 534,185 C532,190 526,192 525,186 C518,182 508,184 502,190 Z" fill="#1c1a36"/>
+  </g>
+
+  <!-- Character 4: Man Kneeling on Right -->
+  <g>
+    <!-- Back Leg -->
+    <path d="M625,425 L665,480 L718,470 L715,458 L672,465 L645,420 Z" fill="#1f204a"/>
+    <!-- Front Leg -->
+    <path d="M565,420 L585,480 L602,478 L585,432 L635,432 L635,412 Z" fill="#2d2e66"/>
+    <!-- Shoes -->
+    <path d="M582,480 L606,480 L606,487 L580,487 Z" fill="#14142b"/>
+    <path d="M718,470 L728,482 L734,476 L722,456 Z" fill="#14142b"/>
+    <!-- Body/Yellow Shirt -->
+    <path d="M582,360 L640,408 L615,418 L568,380 Z" fill="#ffbe26"/>
+    <!-- Arm pushing green puzzle -->
+    <path d="M578,365 L542,388 L508,385 L508,398 L548,402 L585,378 Z" fill="#ffbe26"/>
+    <!-- Hand -->
+    <circle cx="506" cy="391" r="6" fill="#fcd1b6"/>
+    <!-- Head & Hair -->
+    <circle cx="578" cy="350" r="14" fill="#fcd1b6"/>
+    <path d="M568,338 C578,330 595,335 596,352 C594,358 588,358 586,352 C584,344 574,343 568,338 Z" fill="#1c1a36"/>
+  </g>
+</svg>
